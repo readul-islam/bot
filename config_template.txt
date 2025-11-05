@@ -1,0 +1,9 @@
+# Quotex Bot Configuration Template
+# Copy this content to a new file named .env in the project root
+
+QUOTEX_EMAIL=your_email@example.com
+QUOTEX_PASSWORD=your_password
+ASSET=eurusd
+TIMEFRAME=60
+DEMO_MODE=true
+
